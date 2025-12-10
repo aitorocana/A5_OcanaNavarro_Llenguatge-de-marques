@@ -1,0 +1,213 @@
+body{   /* Aquí especificarem que el fons de la pàgina es vegi groga*/
+    
+    
+    background-color: #d5a57f;
+    font-family: Verdana, Arial, sans-serif; font-size: 1em;
+    margin-left: 0;
+    margin-right: 0;
+    margin-bottom: 50px;
+
+}
+
+#header{
+
+    display: flex;flex-direction: row;
+    margin: 50px;
+    margin-top: auto;
+    margin-bottom: 10px; 
+    margin-block: initial; 
+}
+
+#pochita{
+    width: 70px;
+    padding: 10px
+}
+
+h1{
+    
+    color: #e4e9e7
+}
+
+nav {
+    
+    font-size: 30px;
+    padding: 20px;
+    margin-left: 200px;
+}
+
+nav a{
+    
+    justify-content: center;
+    margin: 50px;
+    padding: 5px;
+}
+
+a:link{ /*aixo es quan el link no ha sigut seleccionat, cosa que poso el text-decoration:none
+    per a treure el subratllat que ve per defecte amb els links*/
+
+    color: white;
+    text-decoration: none;
+    
+}
+
+a:visited{ /*quan el link ja ha sigut visitat*/
+    color: white;
+}
+
+a:hover{ /*quan paso el ratoli per lo link com es veura, aplico el color de la base del text*/
+    box-shadow: 10px 5px 15px 5px rgba(17, 17, 17, 0.863);
+    
+    
+  
+}
+
+#generalArticle{
+    width: 100%;
+    min-height: 700px;
+    background-size:cover; 
+    background-color: rgb(228, 222, 222);
+    border-bottom: 50px;
+}
+
+
+h2{
+    padding: 20px;
+    margin-left: 30px;
+    color: rebeccapurple;
+    font-weight: bolder;
+    
+}
+
+p{  
+    justify-content:center;
+    margin: 30px;
+    padding: 10px;
+}
+
+
+footer{
+    bottom: 0;
+    
+}
+
+.imatgePrincipal {
+    display: flex;flex-direction:column;  
+    justify-content: center;
+    gap: 40px;          
+    padding: 30px;
+    text-align: center;
+}
+
+.imatgePrincipal img {
+    width: 600px;         
+    height: 500px;       
+    object-fit: fill;    
+    border-radius: 10px;  
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+}
+
+.fila img:hover {
+    transform: scale(1.02);
+    
+}
+
+.imatgeGranContenedor {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+}
+
+.imatgeGranContenedor img {
+    text-align: center;
+    display: none;
+    width: 1500px;
+    height: 1200px;
+    object-fit: contain;
+    border-radius: 10px;
+    
+    
+}
+
+#rellotge {
+    display: inline-block;
+    border-radius: 10px;
+    border-color: white;
+    padding: 5px 10px;
+    border: 2px solid #242121;  
+    box-shadow: 0 3px 10px rgba(0,0,0,0.3);
+    font-weight: bold;
+    font-size: 20px;
+    margin: 5px 850px ;
+    
+}
+
+#rellotge:hover{
+    color:azure;
+    transform: scale(1.1);
+    
+}
+
+.textinvisible {
+    display: none;        
+    color: rgba(207, 75, 108, 0.712);         
+    font-weight: bold;
+}
+
+.textinvisible:hover{
+    font-size: large;
+    font-style: oblique;
+    font-weight: bolder;
+}
+
+#formulari {
+    max-width: 500px;
+    margin: 50px auto;
+    padding: 25px;
+    border: 2px solid #242121;
+    border-radius: 10px;
+    background-color: #f5f5f5;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+
+#formulari h2 {
+    margin-bottom: 20px;
+    color: #333333;
+}
+
+
+#formulari label {
+    font-weight: bold;
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+}
+
+
+#formulari input[type="password"] {
+    width: 95%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border-radius: 5px;
+    border: 2px solid #ccc;
+    font-size: 15px;
+}
+
+
+#botoCambiar {
+    padding: 10px 20px;
+    border-radius: 5px;
+    border: none;
+    background-color: #242121;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+#botoCambiar:hover {
+    background-color: #444444;
+}
+

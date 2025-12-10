@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Animes favoritos</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="stylesheet" href="styles.css">
+      <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            // Crear un elemento para el reloj
+            const rellotge = document.createElement("div");
+            rellotge.id = "rellotge";
+            rellotge.style.fontSize = "18px";
+            rellotge.style.fontWeight = "bold";
+            rellotge.style.textAlign = "center";
+            rellotge.style.marginBottom = "20px";
+            document.body.insertBefore(rellotge, document.getElementById("generalArticle"));
+
+            let segundos = 0;
+
+            function actualizarRellotge() {
+                segundos++;
+                const horas = Math.floor(segundos / 3600);
+                const minutos = Math.floor((segundos % 3600) / 60);
+                const secs = segundos % 60;
+
+                // Formato HH:MM:SS
+                rellotge.textContent = 
+                    (horas < 10 ? "0" + horas : horas) + ":" +
+                    (minutos < 10 ? "0" + minutos : minutos) + ":" +
+                    (secs < 10 ? "0" + secs : secs);
+            }
+
+            setInterval(actualizarRellotge, 1000); // Actualiza cada segundo
+        });
+        </script>  
+</head>
+<body>
+    <div id="header">
+        <header>
+         <h1>Animes favoritos</h1>
+        </header>
+        <div class="nav">
+            <nav>   <!--el link amb el anchor podrà mostrar cada pagina linekada amb la navegació-->                
+                <a href="index.html"><strong>JOJO'S </strong></a>
+                <a href="vinland.html"><strong>VINLAND SAGA</strong></a>
+                <a href="chainsaw.html"><strong>CHAINSAW MAN</strong></a>
+            </nav>
+        </div>
+    </div>
+    
+    <div id="generalArticle"> 
+        <h2> El arte de Vinland Saga</h2>
+        <div class="imatgePrincipal">
+            <div class="fila">
+                <img src="img/torfin vinland.jpeg" alt="VINLAND">
+                <img src="img/vinland rey.jpeg" alt="VINLAND">
+                <img src="img/paisatge vinlan.jpg" alt="VINLAND">
+            </div>
+            <div class="fila">
+                <img src="img/paisatge vinlan 2.jpg" alt="VINLAND">
+                <img src="img/askellad i torfin vinland.jpeg" alt="VINLAND">
+                <img src="img/paisaje vinlaan.jpg" alt="VINLAND">
+            </div>
+        </div>    
+
+        <div id="formulari">
+
+            <h2>Cambia tu contraseña</h2>
+            <form id="formPassword">
+                <label for="password1">Escribe la nueva contraseña:</label><br>
+                <input type="password" id="password1" required><br><br>
+
+                <label for="password2">Repite la nueva contraseñaa:</label><br>
+                <input type="password" id="password2" required><br><br>
+
+                <button type="button" id="botoCambiar">Cambiar contraseña</button>
+
+                <div id="mensaje" style="margin-top:10px; font-weight:bold;"></div>
+            </form>
+        </div>
+
+        
+    </div>
+    
+    <footer> <!-- Els hi creo classes per si en un futur tinc que canviar-los hi algun tipus de tamany o algo-->
+        <p> <strong>Aitor Ocaña Navarro</strong></p>
+        <p><img src="img/pochita-Photoroom (1).png" alt="pochita" id="pochita"> </p>
+            
+    </footer>
+    
+    <script src="efectetext.js"></script> 
+</body>
+</html>

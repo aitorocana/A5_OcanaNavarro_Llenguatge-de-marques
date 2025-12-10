@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset='utf-8'>
+    <meta http-equiv='X-UA-Compatible' content='IE=edge'>
+    <title>Animes favoritos</title>
+    <meta name='viewport' content='width=device-width, initial-scale=1'>
+    <link rel="stylesheet" href="styles.css">
+    <script>
+        console.log("Pàgina cargada");
+    </script>
+</head>
+<body>
+    <div id="header">
+        <header>
+         <h1>Animes favoritos</h1>
+
+        </header>
+        <div class="nav">
+            <nav>   <!--el link amb el anchor podrà mostrar cada pagina linekada amb la navegació-->                
+                <a href="index.html"><strong>JOJO'S</strong></a>
+                <a href="vinland.html"><strong>VINLAND SAGA</strong></a>
+                <a href="chainsaw.html"><strong>CHAINSAW MAN</strong></a>
+            </nav>
+        </div>
+    </div>
+
+    
+    
+    <div id="generalArticle"> 
+        <h2> Principal poder de la saga JOJO'S: Los Stands</h2>
+        <h2>Algunos de los Stands que más me gustan:</h2>
+        
+        <div class="imatgePrincipal">
+            
+
+            <div class="fila">
+                <img class="miniatura" src="img/chariot requiem.jpg" alt="JOJO">
+                <img class="miniatura" src="img/dio.jpg" alt="JOJO">
+                <img class="miniatura" src="img/golden requiem.png" alt="JOJO">
+            </div>
+
+            <div class="fila">
+                <img class="miniatura" src="img/jotaro.jpg" alt="JOJO">
+                <img class="miniatura" src="img/wonder of u.jpg" alt="JOJO">
+                <img class="miniatura" src="img/made in heaven.jpg" alt="JOJO">
+            </div>
+
+            <div class="imatgeGranContenedor">
+                <img id="imatgeGran" src="" alt="imatgeGran">
+            </div>
+        </div>
+
+    </div>
+                                                                                                          
+    
+    <footer> <!-- Els hi creo classes per si en un futur tinc que canviar-los hi algun tipus de tamany o algo-->
+        <p> <strong>Aitor Ocaña Navarro</strong></p>
+        <p><a href="https://creativecommons.org/licenses/by-sa/4.0/"> <img src="img/creative-commons.png" alt="copyright"></a></p>
+            
+    </footer>
+       
+    
+    <script>
+        const miniaturas = document.querySelectorAll('.miniatura');
+        const imagenGrande = document.getElementById('imatgeGran');
+
+            miniaturas.forEach(mini => {
+            mini.addEventListener('click', () => {
+            
+                imagenGrande.src = mini.src;
+                imagenGrande.alt = mini.alt;
+                imagenGrande.style.display = "block";
+                
+                imagenGrande.style.transform = "scale(0.8)";
+                setTimeout(() => {
+                    imagenGrande.style.transform = "scale(1.05)";
+                }, 50);
+            });
+        });
+    </script>
+</body>
+</html>
